@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brou Nando Emile — Back-End Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <style>
+  
+  </style>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-text">EMILE <span>DEV</span></div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" onclick="closeMobileMenu()">✕</button>
+    <a href="#about" onclick="closeMobileMenu()">À Propos</a>
+    <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+    <a href="#projects" onclick="closeMobileMenu()">Projets</a>
+    <a href="#experience" onclick="closeMobileMenu()">Expérience</a>
+    <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="nav-logo-dot"></span>
+      Emile.dev
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">À Propos</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#experience">Expérience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:12px;">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" onclick="openMobileMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Disponible pour nouvelles opportunités
+      </div>
+
+      <h1 class="hero-name">
+        Brou Nando<br>
+        <span class="hero-name-highlight">Emile</span>
+      </h1>
+
+      <p class="hero-title">
+        Backend Developer<span class="typed-cursor"></span>
+      </p>
+
+      <p class="hero-tagline">
+        Je conçois des expériences digitales élégantes — du pixel parfait à l'architecture backend robuste. Code propre. Produits qui durent.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary">
+          Voir mes projets
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="#contact" class="btn-secondary">
+          Me contacter
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       ABOUT
+  ══════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <div class="about-avatar">
+            <a href="photo.jpeg" target="_blank" class="about-avatar-link">
+              <img src="photo.jpeg" alt="Photo de profil Brou Nando Emile" class="about-avatar-img">
+              <div class="about-avatar-overlay">
+              </div>
+            </a>
+          </div>
+          <div class="about-card-badge">
+            <div class="about-card-badge-icon">🚀</div>
+            <div class="about-card-badge-text">
+              <div class="about-card-badge-num">2+</div>
+              <div class="about-card-badge-label">Années d'expérience</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal reveal-delay-2">
+          <div class="section-label">À Propos</div>
+          <h3>Développeur passionné par le code & l'expérience utilisateur</h3>
+          <p>
+            Je suis <strong>Brou Nando Emile</strong>, développeur Backend basé en Côte d'Ivoire 🇨🇮. Je crée des applications web et mobile performantes, en alliant design soigné et architecture technique solide.
+          </p>
+          <p>
+            Mon approche : comprendre le problème avant d'écrire la première ligne de code. Chaque projet est une opportunité de livrer quelque chose d'exceptionnel — pas juste fonctionnel.
+          </p>
+          <p>
+            Quand je ne code pas, je contribue à des projets open source, j'explore les nouvelles technologies, et j'aide la communauté dev locale à grandir.
+          </p>
+          <div class="about-values">
+            <span class="value-tag">scaling</span>
+            <span class="value-tag">optimisation</span>
+            <span class="value-tag">Performance</span>
+            <span class="value-tag">Open Source</span>
+            <span class="value-tag">Scalable Arch.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-bar reveal">
+        <div class="stat-item">
+          <div class="stat-num" data-count="3">0</div>
+          <div class="stat-label">Projets livrés</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="5">0</div>
+          <div class="stat-label">Clients satisfaits</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="2">0</div>
+          <div class="stat-label">Années d'XP</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="11">0</div>
+          <div class="stat-label">Technologies maîtrisées</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SKILLS
+  ══════════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label reveal">Stack Technique</div>
+      <h2 class="section-title reveal reveal-delay-1">Mes compétences</h2>
+
+      <div class="skills-categories reveal reveal-delay-2">
+        <button class="skill-cat-btn active" onclick="filterSkills('all', this)">Tout</button>
+        <button class="skill-cat-btn" onclick="filterSkills('frontend', this)">Frontend</button>
+        <button class="skill-cat-btn" onclick="filterSkills('backend', this)">Backend</button>
+        <button class="skill-cat-btn" onclick="filterSkills('mobile', this)">Mobile</button>
+        <button class="skill-cat-btn" onclick="filterSkills('tools', this)">Outils</button>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Frontend -->
+        <!-- <div class="skill-card reveal" data-cat="frontend"><span class="skill-icon">⚛️</span><span class="skill-name">React</span></div> -->
+        <div class="skill-card reveal reveal-delay-1" data-cat="frontend"><span class="skill-icon">🔷</span><span class="skill-name">TypeScript</span></div>
+        <!-- <div class="skill-card reveal reveal-delay-2" data-cat="frontend"><span class="skill-icon">💚</span><span class="skill-name">Vue.js</span></div> -->
+        <!-- <div class="skill-card reveal reveal-delay-3" data-cat="frontend"><span class="skill-icon">🎨</span><span class="skill-name">Tailwind</span></div> -->
+        <div class="skill-card reveal reveal-delay-4" data-cat="frontend"><span class="skill-icon">🔥</span><span class="skill-name">Nest.js</span></div>
+        <!-- Backend -->
+        <div class="skill-card reveal" data-cat="backend"><span class="skill-icon">🟢</span><span class="skill-name">Node.js</span></div>
+        <div class="skill-card reveal reveal-delay-1" data-cat="backend"><span class="skill-icon">🐍</span><span class="skill-name">Python</span></div>
+        <div class="skill-card reveal reveal-delay-3" data-cat="backend"><span class="skill-icon">🗄️</span><span class="skill-name">PostgreSQL</span></div>
+        <div class="skill-card reveal reveal-delay-4" data-cat="backend"><span class="skill-icon">🍃</span><span class="skill-name">MongoDB</span></div>
+        <div class="skill-card reveal reveal-delay-4" data-cat="backend"><span class="skill-icon">🪺</span><span class="skill-name">Prisma</span></div>
+        <div class="skill-card reveal reveal-delay-4" data-cat="backend"><span class="skill-icon">🔷</span><span class="skill-name">TypeORM</span></div>
+
+
+        <!-- Mobile -->
+        <!-- Tools -->
+        <div class="skill-card reveal reveal-delay-2" data-cat="tools"><span class="skill-icon">🐳</span><span class="skill-name">Docker</span></div>
+        <div class="skill-card reveal reveal-delay-3" data-cat="tools"><span class="skill-icon">☁️</span><span class="skill-name">AWS</span></div>
+        <div class="skill-card reveal reveal-delay-4" data-cat="tools"><span class="skill-icon">🔧</span><span class="skill-name">Git</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label reveal">Portfolio</div>
+      <h2 class="section-title reveal reveal-delay-1">Projets récents</h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <div class="project-preview">
+            <div class="project-preview-inner">
+              <div class="project-preview-dots"><span></span><span></span><span></span></div>
+              <div class="project-preview-code">
+                <span class="c-green">const</span> <span class="c-blue">app</span> = MongoDB<br>
+                app.<span class="c-purple">use</span>(cors())<br>
+                app.<span class="c-purple">listen</span>(<span class="c-green">3000</span>)<br>
+                <span style="opacity:.4">// ✦ API REST</span>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-overlay-btn">Live Demo</a>
+              <a href="#" class="project-overlay-btn ghost">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">Nest.js</span>
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">PostgreSQL</span>
+            </div>
+            <h3 class="project-title">Gestion de stocks</h3>
+            <p class="project-desc">Plateforme de gestion de stocks avec interface utilisateur moderne et fonctionnalités avancées, une base de données PostgreSQL, une API REST et une interface Admin.</p>
+          </div>
+          <div class="project-footer">
+            <div class="project-stars">
+              ★ <span>48</span>
+            </div>
+            <span>2024</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-preview">
+            <div class="project-preview-inner">
+              <div class="project-preview-dots"><span></span><span></span><span></span></div>
+              <div class="project-preview-code">
+                <span class="c-green">import</span> <span class="c-blue">Prisma</span><br>
+                <span class="c-purple">listen</span> build(ctx) {<br>
+                &nbsp;&nbsp;<span class="c-green">return</span> Scaffold(<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;body: <span class="c-blue">HomeScreen</span>()<br>
+                &nbsp;&nbsp;)}<br>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-overlay-btn">Live Demo</a>
+              <a href="#" class="project-overlay-btn ghost">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">API REST</span>
+              <span class="project-tag">PostgreSQL</span>
+            </div>
+            <h3 class="project-title">E-Commerce </h3>
+            <p class="project-desc">Application web de gestion de commandes avec interface utilisateur moderne et fonctionnalités avancées.</p>
+          </div>
+          <div class="project-footer">
+            <div class="project-stars">★ <span>62</span></div>
+            <span>2024</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-preview">
+            <div class="project-preview-inner">
+              <div class="project-preview-dots"><span></span><span></span><span></span></div>
+              <div class="project-preview-code">
+                <span class="c-green">SELECT</span> * <span class="c-purple">FROM</span> users<br>
+                <span class="c-purple">WHERE</span> active = <span class="c-green">true</span><br>
+                <span class="c-purple">JOIN</span> analytics <span class="c-blue">ON</span><br>
+                &nbsp;&nbsp;users.id = stats.uid<br>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-overlay-btn">Live Demo</a>
+              <a href="#" class="project-overlay-btn ghost">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">NestJS</span>
+              <span class="project-tag">API REST</span>
+              <span class="project-tag">MongoDB</span>
+              <span class="project-tag">Docker</span>
+            </div>
+            <h3 class="project-title">jt</h3>
+            <p class="project-desc"> Une application de titrisation des financements des petites entreprises.</p>
+          </div>
+          <div class="project-footer">
+            <div class="project-stars">★ <span>45</span></div>
+            <span>2023</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       EXPERIENCE
+  ══════════════════════════════════ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label reveal">Parcours</div>
+      <h2 class="section-title reveal reveal-delay-1">Expérience<br>professionnelle</h2>
+
+      <!-- <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2026 — Présent</div>
+          <div class="timeline-title">Back-End Developer Senior</div>
+          <div class="timeline-company">TechSolutions CI · Abidjan, Côte d'Ivoire</div>
+          <div class="timeline-desc">
+            Développement d'applications web et mobile pour des clients africains et internationaux. Architecture microservices, APIs REST, interfaces React modernes. Mentoring de développeurs juniors.
+          </div>
+          <div class="timeline-tech">
+            <span>React</span><span>Node.js</span><span>Docker</span><span>AWS</span>
+          </div>
+        </div> -->
+
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2026</div>
+          <div class="timeline-title">Formation en Python</div>
+          <div class="timeline-company">Udemy</div>
+          <div class="timeline-desc">
+            Création d'interfaces utilisateurs avec Python. Optimisation des performances.
+          </div>
+          <div class="timeline-tech">
+            <span>Python</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025 — 2026</div>
+          <div class="timeline-title">Backend Junior Developer</div>
+          <div class="timeline-company">Startup internationale · Abidjan</div>
+          <div class="timeline-desc">
+            Développement de fonctionnalités backend, gestion de bases de données, tests unitaires. Premiers pas dans le monde professionnelle
+          </div>
+          <div class="timeline-tech">
+            <span>nestjs</span><span>JavaScript</span><span>PostgreSQL</span><span>Docker</span><span>MongoDB</span><span>Prisma</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024 — 2025</div>
+          <div class="timeline-title">BTS Informatique développement d'applications</div>
+          <div class="timeline-company">Institut Supérieur Jean Paul II de Côte d'Ivoire · Abidjan</div>
+          <div class="timeline-desc">
+            Formation en développement web, Algorithmes, Bases de données. Projets de fin d'études sur le développement d'applications web.
+          </div>
+          <div class="timeline-tech">
+            <span>Algorithmique</span><span>Merise(MCD, MOT)</span><span>C</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       CONTACT
+  ══════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label reveal">Contact</div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <h3>Travaillons<br>ensemble ✦</h3>
+          <p>
+            Un projet en tête ? Une idée à concrétiser ? Je suis disponible pour des missions freelance, des collaborations ou des postes à temps plein.
+          </p>
+
+          <div class="contact-socials">
+            <a href="https://github.com/emile4262" target="_blank" class="social-link">
+              <div class="social-link-icon">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0z"/>
+                </svg>
+              </div>
+              <div>
+                <div style="font-weight:500;color:var(--text-primary);font-size:.85rem;">GitHub</div>
+                <div style="font-size:.75rem;">github.com/emiledev</div>
+              </div>
+              <span class="social-link-arrow">→</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/nando-%C3%A9mile-brou-4481b028a/" target="_blank" class="social-link">
+              <div class="social-link-icon" style="color:#0a66c2;">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.24 2.36 4.24 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/>
+                </svg>
+              </div>
+              <div>
+                <div style="font-weight:500;color:var(--text-primary);font-size:.85rem;">LinkedIn</div>
+                <div style="font-size:.75rem;">linkedin.com/in/emiledev</div>
+              </div>
+              <span class="social-link-arrow">→</span>
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=100095180510156" target="_blank" class="social-link">
+              <div class="social-link-icon" style="color:#1877f2;">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-5.373-12-12 5.373-12 12 5.373 12 12zm0-1.44c.595 0 1.077-.125 1.576-.377-4.629-2.332-4.629-5.31 0-3.497 2.716-6.39 2.716-6.39 0-.812-.376-1.545-.977-2.163-1.725z"/>
+                </svg>
+              </div>
+              <div>
+                <div style="font-weight:500;color:var(--text-primary);font-size:.85rem;">Facebook</div>
+                <div style="font-size:.75rem;">facebook.com/nando.emile.brou</div>
+              </div>
+              <span class="social-link-arrow">→</span>
+            </a>
+
+            <a href="https://wa.me/2250152163096" target="_blank" class="social-link">
+              <div class="social-link-icon" style="color:#25d366;">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-1.136-1.012-1.9-2.262-2.123-2.558-.223-.297-.42-.347-.717-.199-.297.149-.967.766-1.164.964-.197.199-.394.223-.691.074-.297-.149-1.263-.617-2.4-1.237-1.136-.62-1.901-1.387-2.123-1.663-.223-.274-.421-.347-.718-.149-.297.149-.967.766-1.164.964-.197.199-.394.223-.691.074-.297-.149-1.263-.617-2.4-1.237-1.136-.62-1.901-1.387-2.123-1.663-.223-.274-.421-.347-.718-.149-.297.149-.967.766-1.164.964z"/>
+                </svg>
+              </div>
+              <div>
+                <div style="font-weight:500;color:var(--text-primary);font-size:.85rem;">WhatsApp</div>
+                <div style="font-size:.75rem;">+225 0152163096</div>
+              </div>
+              <span class="social-link-arrow">→</span>
+            </a>
+
+            <a href="mailto:bnandoemile@gmail.com" class="social-link">
+              <div class="social-link-icon" style="color:var(--accent);">✉</div>
+              <div>
+                <div style="font-weight:500;color:var(--text-primary);font-size:.85rem;">Email</div>
+                <div style="font-size:.75rem;">bnandoemile@gmail.com</div>
+              </div>
+              <span class="social-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal reveal-delay-2" id="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>PRÉNOM</label>
+              <input type="text" placeholder="Jean" required />
+            </div>
+            <div class="form-group">
+              <label>NOM</label>
+              <input type="text" placeholder="Dupont" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>EMAIL</label>
+            <input type="email" placeholder="jean@exemple.com" required />
+          </div>
+          <div class="form-group">
+            <label>SUJET</label>
+            <input type="text" placeholder="Collaboration, Mission freelance..." required />
+          </div>
+          <div class="form-group">
+            <label>MESSAGE</label>
+            <textarea placeholder="Décrivez votre projet..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">
+            Envoyer le message
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-copy">
+      © 2026 <span>Brou Nando Emile</span> — Conçu & développé avec ♥
+    </div>
+    <ul class="footer-links">
+      <li><a href="#hero">Accueil</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </footer>
+
+  <!-- ══════════════════════════════════
+       JAVASCRIPT
+  ══════════════════════════════════ -->
+  <script>
+    /* ─── LOADER ─── */
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('loader').classList.add('hidden');
+      }, 2200);
+    });
+
+    /* ─── CUSTOM CURSOR ─── */
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursorFollower');
+    let mouseX = 0, mouseY = 0;
+    let followerX = 0, followerY = 0;
+
+    document.addEventListener('mousemove', e => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.left = mouseX + 'px';
+      cursor.style.top = mouseY + 'px';
+    });
+
+    function animateFollower() {
+      followerX += (mouseX - followerX) * 0.12;
+      followerY += (mouseY - followerY) * 0.12;
+      follower.style.left = followerX + 'px';
+      follower.style.top = followerY + 'px';
+      requestAnimationFrame(animateFollower);
+    }
+    animateFollower();
+
+    document.querySelectorAll('a, button, .skill-card, .project-card').forEach(el => {
+      el.addEventListener('mouseenter', () => follower.classList.add('hovering'));
+      el.addEventListener('mouseleave', () => follower.classList.remove('hovering'));
+    });
+
+    /* ─── NAVBAR SCROLL ─── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    /* ─── REVEAL ON SCROLL ─── */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ─── COUNT UP ─── */
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const target = parseInt(entry.target.dataset.count);
+          let current = 0;
+          const step = target / 40;
+          const timer = setInterval(() => {
+            current += step;
+            if (current >= target) {
+              entry.target.textContent = target + '+';
+              clearInterval(timer);
+            } else {
+              entry.target.textContent = Math.floor(current);
+            }
+          }, 30);
+          countObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('[data-count]').forEach(el => countObserver.observe(el));
+
+    /* ─── SKILLS FILTER ─── */
+    function filterSkills(cat, btn) {
+      document.querySelectorAll('.skill-cat-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.skill-card').forEach(card => {
+        const show = cat === 'all' || card.dataset.cat === cat;
+        card.style.transition = 'all 0.4s ease';
+        card.style.opacity = show ? '1' : '0.2';
+        card.style.transform = show ? 'scale(1)' : 'scale(0.9)';
+        card.style.pointerEvents = show ? 'auto' : 'none';
+      });
+    }
+
+    /* ─── THEME TOGGLE ─── */
+    const themeToggle = document.getElementById('themeToggle');
+    let isDark = true;
+    themeToggle.addEventListener('click', () => {
+      isDark = !isDark;
+      document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+      themeToggle.textContent = isDark ? '🌙' : '☀️';
+    });
+
+    /* ─── MOBILE MENU ─── */
+    function openMobileMenu() {
+      document.getElementById('mobileMenu').classList.add('open');
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobileMenu').classList.remove('open');
+    }
+
+    /* ─── TYPED EFFECT ─── */
+    const texts = ['Backend Developer', 'Base de donnée', 'Open Source Lover'];
+    let textIdx = 0, charIdx = 0, deleting = false;
+    const typedEl = document.querySelector('.hero-title');
+    
+    function type() {
+      const current = texts[textIdx];
+      if (!deleting) {
+        charIdx++;
+        typedEl.innerHTML = current.slice(0, charIdx) + '<span class="typed-cursor"></span>';
+        if (charIdx === current.length) {
+          deleting = true;
+          setTimeout(type, 2000);
+          return;
+        }
+      } else {
+        charIdx--;
+        typedEl.innerHTML = current.slice(0, charIdx) + '<span class="typed-cursor"></span>';
+        if (charIdx === 0) {
+          deleting = false;
+          textIdx = (textIdx + 1) % texts.length;
+        }
+      }
+      setTimeout(type, deleting ? 50 : 80);
+    }
+    setTimeout(type, 2500);
+
+    /* ─── FORM SUBMIT ─── */
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      
+      // Récupère juste le message
+      const message = e.target.querySelector('textarea').value || '';
+      
+      if (!message.trim()) {
+        alert('Veuillez écrire un message avant d\'envoyer');
+        return;
+      }
+      
+      // Affiche le chargement
+      btn.innerHTML = 'Envoi en cours...';
+      btn.disabled = true;
+      
+      // Envoie un email simple
+      const emailSubject = encodeURIComponent('Message depuis votre portfolio');
+      const emailBody = encodeURIComponent(message);
+      
+      try {
+        // Ouvre l'email avec juste votre adresse
+        window.location.href = `mailto:bnandoemile@gmail.com?subject=${emailSubject}&body=${emailBody}`;
+        
+        // Affiche le succès après un court délai
+        setTimeout(() => {
+          alert('✅ Email envoyé avec succès ! Veuillez cliquer sur "Envoyer" dans votre application email.');
+          btn.innerHTML = '✓ Message envoyé !';
+          btn.style.background = '#059669';
+          setTimeout(() => {
+            btn.innerHTML = `Envoyer <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>`;
+            btn.style.background = '';
+            btn.disabled = false;
+            e.target.reset();
+          }, 3000);
+        }, 1000);
+      } catch (error) {
+        alert('❌ Erreur lors de l\'envoi. Veuillez réessayer.');
+        btn.innerHTML = '✗ Erreur';
+        btn.style.background = '#dc2626';
+        setTimeout(() => {
+          btn.innerHTML = `Envoyer <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>`;
+          btn.style.background = '';
+          btn.disabled = false;
+        }, 3000);
+      }
+    }
+
+    /* ─── PARALLAX HERO ─── */
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const orb1 = document.querySelector('.hero-orb-1');
+      const orb2 = document.querySelector('.hero-orb-2');
+      if (orb1) orb1.style.transform = `translateY(${scrollY * 0.15}px)`;
+      if (orb2) orb2.style.transform = `translateY(${scrollY * -0.1}px)`;
+    });
+  </script>
+</body>
+</html>
